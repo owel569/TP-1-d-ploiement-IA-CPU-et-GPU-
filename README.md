@@ -79,7 +79,7 @@ scripts/       génération déterministe des graphiques et du PDF
 
 ## Rapport
 
-Le rapport universitaire est disponible ici : [Rapport_TP1.pdf](rapport/Rapport_TP1.pdf). Les champs étudiant, enseignant et établissement restent « À compléter ».
+Le rapport universitaire est disponible ici : [Rapport_TP1.pdf](rapport/Rapport_TP1.pdf). Il indique l’étudiant **GUIMBETI Japheth**, l’enseignant **M.BENEL MOSTAFA** et l’établissement **EIGSI**.
 
 ## Documentation
 

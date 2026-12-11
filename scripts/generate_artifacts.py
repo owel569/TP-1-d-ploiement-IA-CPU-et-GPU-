@@ -427,10 +427,9 @@ def build_pdf(rows: list[dict[str, str]], figure_paths: list[Path]) -> None:
         Spacer(1, 1.2 * cm),
         p("<b>Rapport TP1</b>", "TitleCenter"),
         Spacer(1, 1.1 * cm),
-        p("<b>Étudiant :</b> À compléter"),
-        p("<b>Enseignant :</b> À compléter"),
-        p("<b>Établissement :</b> À compléter"),
-        p("<b>Date de soutenance :</b> À compléter"),
+        p("<b>Étudiant :</b> GUIMBETI Japheth"),
+        p("<b>Enseignant :</b> M.BENEL MOSTAFA"),
+        p("<b>Établissement :</b> EIGSI"),
         Spacer(1, 1.3 * cm),
         p(
             "Rapport établi à partir des sorties enregistrées dans le dépôt. "
@@ -709,8 +708,8 @@ def build_pdf(rows: list[dict[str, str]], figure_paths: list[Path]) -> None:
             p("11. Perspectives et annexes", "Section"),
             p(
                 "Perspectives : modèle CIFAR-10 natif, sessions et environnements identifiés, mesures "
-                "répétées contrôlées, exports JSON versionnés et énergie CPU accessible. Les informations "
-                "personnelles sont à compléter; les sessions Colab et les archives brutes restent à vérifier.",
+                "répétées contrôlées, exports JSON versionnés et énergie CPU accessible. Les sessions "
+                "Colab et les archives brutes restent à vérifier.",
             ),
             p("<b>Notebooks et documents techniques</b>"),
         ]

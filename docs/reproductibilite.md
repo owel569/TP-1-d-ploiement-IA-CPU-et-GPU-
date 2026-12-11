@@ -41,7 +41,7 @@ La comparaison historique du notebook 05 attend des JSON dans `results/`; ses ar
 
 ## Informations à compléter / vérifier
 
-- Identité de l’étudiant, enseignant, établissement et éventuelle date de soutenance : **À compléter**.
+- Étudiant : **GUIMBETI Japheth**; enseignant : **M.BENEL MOSTAFA**; établissement : **EIGSI**.
 - Noms ou identifiants des sessions Colab, et confirmation qu’elles étaient distinctes : **À vérifier**.
 - Archivage des JSON et ZIP bruts d’origine : **à fournir s’ils existent**.
 - Contrôle de charge GPU concurrente pendant les mesures NVML : **Non disponible** dans les sorties sauvegardées.
